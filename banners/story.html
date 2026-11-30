@@ -6,9 +6,9 @@
 body{font-family:"Times New Roman","Liberation Serif",serif}
 .card{width:1080px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,var(--bg2) 0%,var(--bg) 70%);color:#fff;display:flex;flex-direction:column;align-items:center;text-align:center}
 .feed{height:1350px}.story{height:1920px}
-.frame{position:absolute;inset:28px 28px 228px;border:2px solid var(--gold);pointer-events:none}
-.story .frame{bottom:300px}
-.main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:60px 90px 40px}
+.frame{position:absolute;inset:28px;border:2px solid var(--gold);pointer-events:none}
+
+.main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 90px 80px}
 .icon{width:110px;height:110px}
 .tag{margin-top:26px;font-family:"Liberation Sans",Arial,sans-serif;font-weight:700;letter-spacing:10px;font-size:30px;color:var(--gold-l)}
 h1{font-size:96px;line-height:1;margin-top:14px;font-weight:700;background:linear-gradient(180deg,var(--gold-l) 0%,var(--gold) 55%,#9c7c45 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -26,9 +26,12 @@ h1{font-size:96px;line-height:1;margin-top:14px;font-weight:700;background:linea
 .phone{margin-top:16px;display:flex;align-items:center;gap:18px;background:linear-gradient(180deg,var(--gold-l),var(--gold) 60%,#a8884f);color:var(--bg);font-weight:700;font-size:76px;padding:14px 44px;border-radius:14px;letter-spacing:1px}
 .phone svg{width:62px;height:62px}
 .story .lead{font-size:42px}.story .only{font-size:40px}.story .phone{font-size:84px}.story .rule{margin:44px 0}.story .sub{font-size:38px;margin-top:40px}
+.top{padding-top:74px;display:flex;flex-direction:column;align-items:center;gap:8px}.top img{width:400px}.top .oab{font-size:20px;letter-spacing:5px;color:var(--gold)}
+.story .top{padding-top:150px}.story .top img{width:460px}.story .top .oab{font-size:24px}.story .main{padding-bottom:200px}
 </style></head><body>
 <div class="card story">
   <div class="frame"></div>
+  <div class="top"><img src="logo-dourado.png" alt="Cristiane Teixeira – Advocacia e Consultoria Jurídica"><div class="oab">OAB/RO 15.742</div></div>
   <div class="main">
     <svg class="icon" viewBox="0 0 100 100"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3cd9c"/><stop offset="1" stop-color="#9c7c45"/></linearGradient></defs><path d="M50 8 94 88H6Z" fill="none" stroke="url(#g)" stroke-width="7" stroke-linejoin="round"/><rect x="45.5" y="36" width="9" height="30" rx="4" fill="url(#g)"/><circle cx="50" cy="76" r="5.5" fill="url(#g)"/></svg>
     <div class="tag">ALERTA DE GOLPE</div>
@@ -40,6 +43,5 @@ h1{font-size:96px;line-height:1;margin-top:14px;font-weight:700;background:linea
     <div class="phone"><svg viewBox="0 0 24 24"><path fill="#1c1712" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>(69) 99234-8643</div>
     <p class="sub">Mensagem de outro número? Não responda e não pague.</p>
   </div>
-  <div class="foot"><img src="logo.jpeg" alt="Cristiane Teixeira"><div class="oab">OAB/RO 15.742</div></div>
 </div>
 </body></html>
