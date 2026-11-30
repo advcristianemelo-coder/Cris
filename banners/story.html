@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+:root{--navy:#0f1f3a;--navy2:#172c52;--gold:#c9a45c;--gold2:#e6cf9a;--red:#c8312f;--ink:#1b1b1b;--paper:#fbf8f1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Times New Roman","Liberation Serif",serif;background:var(--navy)}
+.card{width:1080px;position:relative;overflow:hidden;background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:60px 68px;display:flex;flex-direction:column}
+.feed{height:1350px}.story{height:1920px;padding:120px 76px 110px}
+.card:before{content:"";position:absolute;inset:26px;border:2px solid rgba(201,164,92,.55);pointer-events:none}
+.badge{align-self:flex-start;background:var(--red);color:#fff;font-family:"Liberation Sans",Arial,sans-serif;font-weight:700;letter-spacing:4px;font-size:26px;padding:12px 26px;border-radius:4px;display:flex;align-items:center;gap:14px}
+.badge svg{width:30px;height:30px}
+h1{font-size:86px;line-height:1;margin-top:24px;color:var(--gold2);font-weight:700}
+.lead{font-size:32px;line-height:1.3;margin-top:22px;color:#fff}
+.lead b{color:var(--gold2)}
+.box{background:var(--paper);color:var(--ink);border-radius:10px;padding:24px 32px;margin-top:26px}
+.box h2{font-size:32px;color:var(--navy);text-transform:uppercase;letter-spacing:1.5px;border-bottom:2px solid var(--gold);padding-bottom:10px;margin-bottom:16px}
+ul{list-style:none}
+li{font-size:27px;line-height:1.25;padding-left:46px;position:relative;margin:9px 0}
+li:before{position:absolute;left:0;top:2px;width:32px;height:32px;border-radius:50%;color:#fff;font-family:"Liberation Sans",Arial,sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+.how li:before{content:"!";background:var(--red)}
+.do li:before{content:"✓";background:#2f7a4a}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.cols .box{margin-top:24px}
+.strong{background:var(--red);color:#fff;border-radius:10px;padding:26px 32px;margin-top:24px;font-size:34px;line-height:1.25;text-align:center;font-weight:700}
+.strong span{display:block;font-weight:400;font-size:26px;margin-top:8px;opacity:.95}
+.foot{margin-top:auto;padding-top:26px;display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid rgba(201,164,92,.5)}
+.name{font-size:40px;color:var(--gold2);font-weight:700}
+.role{font-size:24px;letter-spacing:3px;text-transform:uppercase;opacity:.85;margin-top:4px}
+.tip{font-size:26px;text-align:right;font-style:italic;max-width:430px;line-height:1.25}
+.story h1{font-size:110px}.story .lead{font-size:40px}.story li{font-size:33px}.story .box h2{font-size:36px}.story .strong{font-size:40px}.story .strong span{font-size:30px}
+.story .box{margin-top:36px}.story .cols .box{margin-top:36px}.story .strong{margin-top:36px}
+</style></head><body>
+<div class="card story">
+  <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 21h20L12 3z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>ALERTA DE GOLPE</div>
+  <h1>Golpe do Falso Advogado</h1>
+  <p class="lead">Criminosos estão usando <b>meu nome e minha foto</b> para entrar em contato com clientes e pedir dinheiro.</p>
+  <div class="box how">
+    <h2>Como o golpe funciona</h2>
+    <ul>
+      <li>Mensagem por WhatsApp de um número desconhecido, com minha foto no perfil.</li>
+      <li>Dizem que você tem valores a receber no seu processo.</li>
+      <li>Pedem PIX de “taxa”, “custas” ou “imposto” para liberar o dinheiro.</li>
+    </ul>
+  </div>
+  <div class="strong">Eu NÃO peço pagamento para liberar valores de processo.<span>Nenhuma cobrança desse tipo é feita por mim por WhatsApp.</span></div>
+  <div class="cols">
+    <div class="box do"><h2>Proteja-se</h2><ul>
+      <li>Confirme pelo contato oficial do escritório.</li>
+      <li>Não clique em links nem envie códigos ou dados.</li>
+    </ul></div>
+    <div class="box do"><h2>Recebeu?</h2><ul>
+      <li>Não pague. Bloqueie e denuncie o número.</li>
+      <li>Registre boletim de ocorrência e me avise.</li>
+    </ul></div>
+  </div>
+  <div class="foot">
+    <div><div class="name">Dra. Cristiane Melo</div><div class="role">Advocacia</div></div>
+    <div class="tip">Na dúvida, fale comigo antes de pagar qualquer valor.</div>
+  </div>
+</div>
+</body></html>
